@@ -6,11 +6,6 @@ An AI-assisted support-ticket system that takes the manual triage out of a suppo
 
 Support agents were triaging incoming emails by hand — reading each one, guessing at category/priority, and writing replies from scratch even when the answer already existed in a knowledge base. This project automates the repetitive part of that loop (classification, first-pass resolution) while keeping a human in charge of anything the AI isn't confident about, with an admin/agent role split and a metrics dashboard to track how well the automation is doing.
 
-## Live demo
-
-https://ticket-management-project-production.up.railway.app
-
-Demo login: `demouser@example.com` / `demouserpass`
 
 ## Features
 
